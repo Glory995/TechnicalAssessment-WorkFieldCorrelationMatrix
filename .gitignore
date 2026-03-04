@@ -1,0 +1,27 @@
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Checkpoint files (optional but recommended)
+checkpoint.json
+
+# Output files (if generated)
+correlation_matrix.json
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
