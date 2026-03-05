@@ -9,9 +9,9 @@ Each cell quantifies how similar two fields are, expressed as an integer rank fr
 
 ## Methodology
 
-### Approach Chosen: LLM Semantic Scoring
+### Approach Chosen: L4LM Semantic Scoring
 
-Pairs of work fields are scored by Claude (claude-sonnet-4) using a structured prompt that asks the model to rate **occupational similarity** on a 0–100 scale. The model draws on world knowledge about:
+Pairs of work fields are scored by OenRouter LLamma 3  using a structured prompt that asks the model to rate **occupational similarity** on a 0–100 scale. The model draws on world knowledge about:
 - shared skills and tools
 - typical career transitions between fields
 - domain/industry proximity
